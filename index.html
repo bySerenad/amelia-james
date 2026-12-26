@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ամելիա և Ջեյմս — Հարսանեկան հրավեր</title>
+  <meta name="description" content="Ամելիա և Ջեյմս — Մենք ամուսնանում ենք: Սիրով հրավիրում ենք կիսելու մեր երջանկությունը:" />
+
+  <!-- Google Fonts: Script + Editorial Serif + Armenian Serif & Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@200;300;400;500;600&family=Noto+Sans+Armenian:wght@200;300;400;500;600&family=Noto+Serif+Armenian:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="lang-hy">
+  <!-- Subtle Gold Particle Canvas -->
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+
+  <!-- Elegant Entrance Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <span class="preloader-monogram" data-i18n="monogram">Ա &amp; Ջ</span>
+    </div>
+  </div>
+
+  <!-- Minimal Floating Navigation & Language Switcher -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="header-monogram" data-i18n="monogram">Ա &amp; Ջ</a>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#story" data-i18n="navStory">Պատմություն</a>
+      <a href="#about" data-i18n="navAbout">Մեր մասին</a>
+      <a href="#gallery" data-i18n="navGallery">Պատկերասրահ</a>
+      <a href="#time-place" data-i18n="navTimePlace">Ժամ և վայր</a>
+      <a href="#messages" data-i18n="navMessages">Մաղթանքներ</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="hy">ՀԱՅ</button>
+        <span class="lang-sep">|</span>
+        <button type="button" class="lang-btn" data-lang="en">ENG</button>
+      </div>
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav">
+      <a href="#story" data-i18n="navStory">Պատմություն</a>
+      <a href="#about" data-i18n="navAbout">Մեր մասին</a>
+      <a href="#gallery" data-i18n="navGallery">Պատկերասրահ</a>
+      <a href="#time-place" data-i18n="navTimePlace">Ժամ և վայր</a>
+      <a href="#messages" data-i18n="navMessages">Մաղթանքներ</a>
+      <a href="#rsvp" data-i18n="btnAttend">ԿՄԱՍՆԱԿՑԵՄ</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-wrap">
+        <img src="assets/images/hero-couple.jpg" alt="Amelia and James" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-frame">
+        <span class="hero-corner hero-corner-tl"></span>
+        <span class="hero-corner hero-corner-tr"></span>
+        <span class="hero-corner hero-corner-bl"></span>
+        <span class="hero-corner hero-corner-br"></span>
+
+        <div class="hero-content">
+          <h1 class="hero-names script-font" data-i18n="heroNames">Ամելիա և Ջեյմս</h1>
+          <div class="hero-divider"></div>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">ՄԵՆՔ ԱՄՈՒՍՆԱՆՈՒՄ ԵՆՔ</p>
+          <p class="hero-date" data-i18n="heroDate">ԿԻՐԱԿԻ, ՓԵՏՐՎԱՐԻ 14, 2027</p>
+        </div>
+      </div>
+
+      <a href="#countdown" class="scroll-cue" aria-label="Scroll down">
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- 2. COMING SOON COUNTDOWN -->
+    <section id="countdown" class="countdown-section section-pad">
+      <div class="container">
+        <p class="coming-soon-label reveal-up" data-i18n="comingSoon">ՇՈՒՏՈՎ</p>
+
+        <div class="countdown-grid reveal-up" data-delay="120">
+          <div class="countdown-item">
+            <span class="countdown-value" id="cd-days">64</span>
+            <span class="countdown-unit" data-i18n="days">ՕՐ</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="cd-hours">04</span>
+            <span class="countdown-unit" data-i18n="hours">ԺԱՄ</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="cd-minutes">40</span>
+            <span class="countdown-unit" data-i18n="minutes">ՐՈՊԵ</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="cd-seconds">30</span>
+            <span class="countdown-unit" data-i18n="seconds">ՎԱՅՐԿՅԱՆ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FULL-WIDTH VEIL KISS PORTRAIT -->
+    <section class="feature-photo-section">
+      <div class="feature-photo-wrap reveal-scale">
+        <img src="assets/images/veil-kiss.jpg" alt="Wedding veil kiss" class="feature-photo-img" />
+        <div class="feature-photo-vignette"></div>
+      </div>
+    </section>
+
+    <!-- 4. LOVE STORY TIMELINE -->
+    <section id="story" class="story-section section-pad">
+      <div class="container">
+        <h2 class="section-title script-font reveal-up" data-i18n="storyTitle">Սիրո պատմություն</h2>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <!-- Milestone 1: Text Left, Image Right -->
+          <article class="timeline-item timeline-item-left">
+            <div class="timeline-text reveal-left">
+              <h3 class="timeline-heading script-font" data-i18n="story1Title">Առաջին հանդիպում</h3>
+              <p class="timeline-date" data-i18n="story1Date">Շաբաթ, հուլիսի 16, 2023</p>
+              <p class="timeline-desc" data-i18n="story1Desc">
+                Ամեն ինչ սկսվեց պատահական հայացքից և անկեղծ ժպիտից՝ մի տաք ամառային երեկո, երբ ժամանակը կարծես կանգ առավ մեզ համար:
+              </p>
+            </div>
+            <div class="timeline-node" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-arc timeline-arc-right"></span>
+            </div>
+            <div class="timeline-media reveal-right">
+              <div class="timeline-circle">
+                <img src="assets/images/story-meet.jpg" alt="First Meet" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 2: Image Left, Text Right -->
+          <article class="timeline-item timeline-item-right">
+            <div class="timeline-media reveal-left">
+              <div class="timeline-circle">
+                <img src="assets/images/story-date.jpg" alt="First Date" />
+              </div>
+            </div>
+            <div class="timeline-node" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-arc timeline-arc-left"></span>
+            </div>
+            <div class="timeline-text reveal-right">
+              <h3 class="timeline-heading script-font" data-i18n="story2Title">Առաջին ժամադրություն</h3>
+              <p class="timeline-date" data-i18n="story2Date">Երեքշաբթի, հուլիսի 18, 2023</p>
+              <p class="timeline-desc" data-i18n="story2Desc">
+                Անվերջ զրույցներ, ծիծաղ և սրտի թրթիռ. այդ երեկո երկուսս էլ հասկացանք, որ սա պարզապես հանդիպում չէր, այլ մեր պատմության սկիզբը:
+              </p>
+            </div>
+          </article>
+
+          <!-- Milestone 3: Text Left, Image Right -->
+          <article class="timeline-item timeline-item-left">
+            <div class="timeline-text reveal-left">
+              <h3 class="timeline-heading script-font" data-i18n="story3Title">Ամուսնության առաջարկություն</h3>
+              <p class="timeline-date" data-i18n="story3Date">Երեքշաբթի, հուլիսի 18, 2025</p>
+              <p class="timeline-desc" data-i18n="story3Desc">
+                Երկնքի տակ՝ ոսկեգույն մայրամուտի լույսի ներքո, հնչեց ամենակարևոր հարցը, և «Այո» բառը միավորեց մեր ճակատագրերը ընդմիշտ:
+              </p>
+            </div>
+            <div class="timeline-node" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-arc timeline-arc-right"></span>
+            </div>
+            <div class="timeline-media reveal-right">
+              <div class="timeline-circle">
+                <img src="assets/images/story-proposal.jpg" alt="Marriage Proposal" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 4: Image Left, Text Right -->
+          <article class="timeline-item timeline-item-right">
+            <div class="timeline-media reveal-left">
+              <div class="timeline-circle">
+                <img src="assets/images/story-engagement.jpg" alt="Our Engagement" />
+              </div>
+            </div>
+            <div class="timeline-node" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-arc timeline-arc-left"></span>
+            </div>
+            <div class="timeline-text reveal-right">
+              <h3 class="timeline-heading script-font" data-i18n="story4Title">Մեր նշանադրությունը</h3>
+              <p class="timeline-date" data-i18n="story4Date">Հինգշաբթի, սեպտեմբերի 21, 2025</p>
+              <p class="timeline-desc" data-i18n="story4Desc">
+                Մեր հարազատների ու ընկերների ջերմ մաղթանքների ու սիրո շրջապատում նշեցինք մեր կյանքի նոր փուլի գեղեցիկ սկիզբը:
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT US (2x2 GRID) -->
+    <section id="about" class="about-section section-pad">
+      <div class="container">
+        <h2 class="section-title script-font reveal-up" data-i18n="aboutTitle">Մեր մասին</h2>
+
+        <div class="about-grid reveal-up" data-delay="100">
+          <!-- Quadrant 1: Bride Text -->
+          <div class="about-cell about-text-cell">
+            <h3 class="about-name script-font" data-i18n="brideName">Ամելիա Ուիլյամս</h3>
+            <p class="about-bio" data-i18n="brideBio">
+              Երազկոտ, ջերմ ու ստեղծագործ հոգի, ով սիրում է արվեստ, ճանապարհորդություններ և կյանքի փոքրիկ գեղեցիկ պահերը: Նրա ժպիտը լուսավորում է յուրաքանչյուր օրը և ջերմություն պարգևում բոլորին:
+            </p>
+          </div>
+
+          <!-- Quadrant 2: Bride Photo -->
+          <div class="about-cell about-photo-cell">
+            <div class="about-photo-frame">
+              <img src="assets/images/bride-portrait.jpg" alt="Amelia Williams" />
+            </div>
+          </div>
+
+          <!-- Quadrant 3: Groom Photo -->
+          <div class="about-cell about-photo-cell">
+            <div class="about-photo-frame">
+              <img src="assets/images/groom-portrait.jpg" alt="James Jackson" />
+            </div>
+          </div>
+
+          <!-- Quadrant 4: Groom Text -->
+          <div class="about-cell about-text-cell">
+            <h3 class="about-name script-font" data-i18n="groomName">Ջեյմս Ջեքսոն</h3>
+            <p class="about-bio" data-i18n="groomBio">
+              Հոգատար, հումորով լի և վստահելի զուգընկեր, ով միշտ կարողանում է անակնկալներ մատուցել և Ամելիայի կյանքը լցնել անսահման ջերմությամբ, վստահությամբ ու խաղաղությամբ:
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALLERY (3x3 GRID + LIGHTBOX) -->
+    <section id="gallery" class="gallery-section section-pad">
+      <div class="container">
+        <h2 class="section-title script-font reveal-up" data-i18n="galleryTitle">Պատկերասրահ</h2>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-item reveal-up" data-index="0" aria-label="View gallery photo 1">
+            <img src="assets/images/hero-couple.jpg" alt="Couple in golden field" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="1" aria-label="View gallery photo 2">
+            <img src="assets/images/story-date.jpg" alt="Couple by the lake" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="2" aria-label="View gallery photo 3">
+            <img src="assets/images/veil-kiss.jpg" alt="Veil kiss" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="3" aria-label="View gallery photo 4">
+            <img src="assets/images/story-meet.jpg" alt="Romantic walk" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="4" aria-label="View gallery photo 5">
+            <img src="assets/images/story-proposal.jpg" alt="Proposal moment" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="5" aria-label="View gallery photo 6">
+            <img src="assets/images/video-poster.jpg" alt="Hillside portrait" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="6" aria-label="View gallery photo 7">
+            <img src="assets/images/story-engagement.jpg" alt="Engagement flowers" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="7" aria-label="View gallery photo 8">
+            <img src="assets/images/bride-portrait.jpg" alt="Bride portrait" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+          <button type="button" class="gallery-item reveal-up" data-index="8" aria-label="View gallery photo 9">
+            <img src="assets/images/groom-portrait.jpg" alt="Groom portrait" />
+            <span class="gallery-hover"><span>+</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TIME & PLACE -->
+    <section id="time-place" class="events-section section-pad">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-title script-font reveal-up" data-i18n="timePlaceTitle">Ժամ և վայր</h2>
+          <div class="carousel-controls reveal-up">
+            <button type="button" class="carousel-btn" id="events-prev" aria-label="Previous event">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="events-next" aria-label="Next event">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="events-track-wrap">
+          <div class="events-track" id="events-track">
+            <!-- Event 1 -->
+            <article class="event-card reveal-up">
+              <div class="event-img-wrap">
+                <img src="assets/images/venue-reception.jpg" alt="The Reception" />
+              </div>
+              <div class="event-body">
+                <h3 class="event-title script-font" data-i18n="event1Title">Ընդունելություն</h3>
+                <p class="event-desc" data-i18n="event1Desc">
+                  Դիմավորում ենք մեր սիրելի հյուրերին ողջույնի շամպայնով, կենդանի երաժշտությամբ և ջերմ ժպիտներով:
+                </p>
+                <div class="event-meta">
+                  <p data-i18n="event1Date">Կիրակի, Փետրվարի 14, 2027</p>
+                  <p data-i18n="event1Time">17:30</p>
+                </div>
+                <div class="event-address">
+                  <p data-i18n="event1Place">«Դվին» Հանդիսությունների Սրահ</p>
+                  <p data-i18n="event1Street">Պարոնյան փող. 40, Երևան</p>
+                </div>
+                <a
+                  href="https://maps.google.com/?q=Paronyan+40+Yerevan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gold-btn"
+                  data-i18n="mapsBtn"
+                >ՔԱՐՏԵԶ</a>
+              </div>
+            </article>
+
+            <!-- Event 2 -->
+            <article class="event-card reveal-up" data-delay="100">
+              <div class="event-img-wrap">
+                <img src="assets/images/venue-ceremony.jpg" alt="The Ceremony" />
+              </div>
+              <div class="event-body">
+                <h3 class="event-title script-font" data-i18n="event2Title">Պսակադրություն</h3>
+                <p class="event-desc" data-i18n="event2Desc">
+                  Եկեղեցական օրհնության և սրբազան պսակադրության հանդիսավոր արարողություն մեր մտերիմների ներկայությամբ:
+                </p>
+                <div class="event-meta">
+                  <p data-i18n="event2Date">Կիրակի, Փետրվարի 14, 2027</p>
+                  <p data-i18n="event2Time">15:00</p>
+                </div>
+                <div class="event-address">
+                  <p data-i18n="event2Place">Սբ. Գրիգոր Լուսավորիչ Եկեղեցի</p>
+                  <p data-i18n="event2Street">Երվանդ Քոչարի փող. 10, Երևան</p>
+                </div>
+                <a
+                  href="https://maps.google.com/?q=Saint+Gregory+the+Illuminator+Cathedral+Yerevan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gold-btn"
+                  data-i18n="mapsBtn"
+                >ՔԱՐՏԵԶ</a>
+              </div>
+            </article>
+
+            <!-- Event 3 -->
+            <article class="event-card reveal-up" data-delay="200">
+              <div class="event-img-wrap">
+                <img src="assets/images/venue-party.jpg" alt="Wedding Party" />
+              </div>
+              <div class="event-body">
+                <h3 class="event-title script-font" data-i18n="event3Title">Տոնական երեկո</h3>
+                <p class="event-desc" data-i18n="event3Desc">
+                  Հանդիսավոր ընթրիք, առաջին պար, անակնկալ շոու-ծրագիր և անմոռանալի երեկո մինչև ուշ գիշեր:
+                </p>
+                <div class="event-meta">
+                  <p data-i18n="event3Date">Կիրակի, Փետրվարի 14, 2027</p>
+                  <p data-i18n="event3Time">19:00</p>
+                </div>
+                <div class="event-address">
+                  <p data-i18n="event3Place">«Դվին» Մեծ Սրահ</p>
+                  <p data-i18n="event3Street">Պարոնյան փող. 40, Երևան</p>
+                </div>
+                <a
+                  href="https://maps.google.com/?q=Paronyan+40+Yerevan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gold-btn"
+                  data-i18n="mapsBtn"
+                >ՔԱՐՏԵԶ</a>
+              </div>
+            </article>
+
+            <!-- Event 4 -->
+            <article class="event-card reveal-up" data-delay="300">
+              <div class="event-img-wrap">
+                <img src="assets/images/hero-couple.jpg" alt="After Party" />
+              </div>
+              <div class="event-body">
+                <h3 class="event-title script-font" data-i18n="event4Title">Երեկոյան շարունակություն</h3>
+                <p class="event-desc" data-i18n="event4Desc">
+                  Երաժշտություն, կոկտեյլներ և ջերմ պարեր աստղազարդ երկնքի տակ՝ շարունակելու մեր տոնական երեկոն:
+                </p>
+                <div class="event-meta">
+                  <p data-i18n="event4Date">Կիրակի, Փետրվարի 14, 2027</p>
+                  <p data-i18n="event4Time">22:30</p>
+                </div>
+                <div class="event-address">
+                  <p data-i18n="event4Place">Այգու Տեռասա</p>
+                  <p data-i18n="event4Street">Պարոնյան փող. 40, Երևան</p>
+                </div>
+                <a
+                  href="https://maps.google.com/?q=Paronyan+40+Yerevan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gold-btn"
+                  data-i18n="mapsBtn"
+                >ՔԱՐՏԵԶ</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WEDDING VIDEO FEATURE -->
+    <section class="video-section section-pad">
+      <div class="container">
+        <div class="video-card reveal-scale" id="video-trigger" role="button" tabindex="0" aria-label="Play wedding love story film">
+          <img src="assets/images/video-poster.jpg" alt="Amelia and James Film" class="video-poster" />
+          <div class="video-overlay">
+            <span class="video-top-badge" data-i18n="videoTitle">Ամելիա + Ջեյմս | 02:23</span>
+            <span class="video-center-names" data-i18n="videoCouple">ԱՄԵԼԻԱ + ՋԵՅՄՍ</span>
+            <div class="play-btn-wrap">
+              <span class="play-pulse"></span>
+              <span class="play-btn">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </span>
+            </div>
+            <span class="video-watch-label" data-i18n="videoWatch">Դիտել սիրո պատմությունը</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. DRESS CODE & REGISTRY -->
+    <section id="dress-code" class="registry-section section-pad">
+      <div class="container container-narrow">
+        <h2 class="section-title script-font reveal-up" data-i18n="dressTitle">Դրես-կոդ և նվերների ցանկ</h2>
+        <p class="registry-sub reveal-up" data-delay="80" data-i18n="dressSubtitle">Մենք ամուսնանում ենք</p>
+        <p class="registry-desc reveal-up" data-delay="140" data-i18n="dressDesc">
+          Մեր տոնը կանցկացվի դասական երեկոյան ոճով (Black Tie Optional)՝ մուգ կապույտ, ոսկեգույն և նուրբ շամպայն երանգներով: Ձեր ներկայությունը մեր ամենամեծ նվերն է, իսկ ցանկության դեպքում կարող եք ծանոթանալ մեր նվերների ցանկին:
+        </p>
+        <div class="reveal-up" data-delay="200">
+          <button type="button" class="gold-btn gold-btn-wide" id="open-registry-btn" data-i18n="registryBtn">
+            ՆՎԵՐՆԵՐԻ ՑԱՆԿ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. ROMANTIC QUOTE -->
+    <section class="quote-section section-pad">
+      <div class="container container-narrow">
+        <blockquote class="romantic-quote reveal-up">
+          <p class="quote-text script-font" data-i18n="quoteText">
+            «Ոչ ոք երբևէ չի չափել՝ նույնիսկ բանաստեղծները, թե որքան կարող է տեղավորել սիրտը:»
+          </p>
+          <footer class="quote-author" data-i18n="quoteAuthor">— Զելդա Ֆիցջերալդ</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 11. MESSAGE WALL (3x3 GRID) -->
+    <section id="messages" class="messages-section section-pad">
+      <div class="container">
+        <h2 class="section-title script-font reveal-up" data-i18n="messagesTitle">Բարեմաղթանքների պատ</h2>
+
+        <div class="messages-grid" id="messages-grid">
+          <!-- Populated dynamically from translations + localStorage -->
+        </div>
+
+        <div class="messages-action reveal-up">
+          <button type="button" class="outline-gold-btn" id="open-wish-btn" data-i18n="leaveWishBtn">
+            ԹՈՂՆԵԼ ԲԱՐԵՄԱՂԹԱՆՔ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. RSVP FOOTER -->
+    <section id="rsvp" class="rsvp-section section-pad">
+      <div class="container container-narrow">
+        <div class="rsvp-buttons reveal-up">
+          <button type="button" class="gold-btn rsvp-cta" id="btn-attend" data-i18n="btnAttend">
+            ԿՄԱՍՆԱԿՑԵՄ
+          </button>
+          <button type="button" class="dark-gold-btn rsvp-cta" id="btn-decline" data-i18n="btnDecline">
+            ՉԵՄ ԿԱՐՈՂ ՄԱՍՆԱԿՑԵԼ
+          </button>
+        </div>
+        <p class="rsvp-footer-note reveal-up" data-i18n="footerCredit">
+          Սիրով՝ Ամելիա և Ջեյմս · 2027
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-content">
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+      <img src="" alt="Gallery preview" id="lightbox-img" />
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+      <div class="lightbox-counter" id="lightbox-counter">1 / 9</div>
+    </div>
+  </div>
+
+  <!-- ANIMATED FILM SLIDESHOW MODAL -->
+  <div class="modal-backdrop" id="video-modal" aria-hidden="true">
+    <div class="modal-card video-modal-card">
+      <button type="button" class="modal-close" id="video-modal-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="film-stage" id="film-stage">
+        <img src="assets/images/hero-couple.jpg" alt="Wedding film slide" id="film-slide-img" class="film-slide-img" />
+        <div class="film-caption-bar">
+          <p class="film-caption script-font" id="film-caption"></p>
+          <div class="film-progress-track"><div class="film-progress-fill" id="film-progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGISTRY MODAL -->
+  <div class="modal-backdrop" id="registry-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="registry-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <h3 class="modal-title script-font" data-i18n="registryModalTitle">Նվերների ցանկ</h3>
+      <p class="modal-sub" data-i18n="registryModalSub">
+        Ձեր ջերմ ներկայությունն արդեն մեծ նվեր է: Եթե ցանկանում եք ուրախացնել մեզ հուշանվերով, ահա մեր փոքրիկ ցանկը:
+      </p>
+      <ul class="registry-list" id="registry-list"></ul>
+    </div>
+  </div>
+
+  <!-- LEAVE A WISH MODAL -->
+  <div class="modal-backdrop" id="wish-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="wish-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <h3 class="modal-title script-font" data-i18n="wishModalTitle">Թողնել բարեմաղթանք</h3>
+      <form id="wish-form" class="modal-form">
+        <label>
+          <span data-i18n="fieldName">Ձեր անունը</span>
+          <input type="text" id="wish-author" required maxlength="60" />
+        </label>
+        <label>
+          <span data-i18n="fieldWish">Ձեր բարեմաղթանքը</span>
+          <textarea id="wish-text" rows="4" required maxlength="240"></textarea>
+        </label>
+        <button type="submit" class="gold-btn full-width" data-i18n="submitWishBtn">ՀՐԱՊԱՐԱԿԵԼ</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- RSVP MODAL -->
+  <div class="modal-backdrop" id="rsvp-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="rsvp-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <h3 class="modal-title script-font" id="rsvp-modal-title">Հաստատել մասնակցությունը</h3>
+      <form id="rsvp-form" class="modal-form">
+        <input type="hidden" id="rsvp-status-input" value="attending" />
+        <label>
+          <span data-i18n="fieldName">Ձեր անունը և ազգանունը</span>
+          <input type="text" id="rsvp-name" required maxlength="80" />
+        </label>
+        <label id="rsvp-guests-wrap">
+          <span data-i18n="fieldGuests">Հյուրերի քանակը</span>
+          <select id="rsvp-guests">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="fieldNote">Հաղորդագրություն զույգին (ըստ ցանկության)</span>
+          <textarea id="rsvp-note" rows="3" maxlength="200"></textarea>
+        </label>
+        <button type="submit" class="gold-btn full-width" data-i18n="submitRsvpBtn">ՈՒՂԱՐԿԵԼ ՊԱՏԱՍԽԱՆԸ</button>
+      </form>
+      <div class="rsvp-success" id="rsvp-success" hidden>
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <p id="rsvp-success-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
